@@ -38,4 +38,4 @@ mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, "entry.txt"), ENTRY + "\n", "utf8");
 
 console.log(ENTRY);
-console.log(`(${ENTRY.length} chars, fan still blinking, toe itching)`);
+console.log(`(${ENTRY.length} chars, fan light still blinking, toe still itching)`);
